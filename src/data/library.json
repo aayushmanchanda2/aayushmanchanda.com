@@ -6506,6 +6506,32 @@
     "domain": "hue.run",
     "saved_date": "2026-11-30",
     "kind": "article",
-    "note": "Josh Le argues that the best work comes from choosing a problem you genuinely care about, especially as AI redraws the obvious career paths."
+    "note": "Josh Le argues that the best work comes from choosing a problem you genuinely care about, especially as AI redraws the obvious career paths.",
+    "tldr": "Josh Le argues that rapid AI change makes choosing meaningful, self-directed work more important than following inherited career maps.",
+    "highlights": [
+      {
+        "text": "Conviction without prudence gets you killed. Prudence without conviction never allows you to even start.",
+        "note": "A useful test for balancing ambition with judgment.",
+        "color": "amber"
+      },
+      {
+        "text": "Does it get taller as the world changes? In this era, a good mountain is one that matters more as we get closer to AGI, not less.",
+        "note": "Choose work whose importance compounds as AI advances.",
+        "color": "blue"
+      }
+    ],
+    "excerpt": "In the summer of 1937, a French poet named René Daumal was in the Alps when he began writing Mount Analogue, a non-Euclidean novel about a hidden mountain that reveals itself only to those who sincerely seek it.",
+    "block": {
+      "best_for": "People choosing long-term work in a fast-changing AI landscape.",
+      "tip": "Test a path by asking whether you would keep climbing without reaching the top and whether it matters more as AI advances.",
+      "needs": [
+        "A problem you sincerely want to pursue"
+      ],
+      "start_here": [
+        "Name the mountain you want to climb.",
+        "Ask whether you would keep climbing without reaching the summit.",
+        "Check whether the work matters more as the world approaches AGI."
+      ]
+    }
   }
 ]
