@@ -1660,5 +1660,14 @@
     "verdict": "watching",
     "note": "A local, MIT-licensed CLI that scans codebases before deploys for leaked secrets, missing environment variables, expired certificates, and broken metadata.",
     "status_date": "2026-11-30"
+  },
+  {
+    "slug": "marc-md-agent-skills-by-marc-kohlbrugge",
+    "name": "marc.md",
+    "url": "https://marc.md/",
+    "category": "unsorted",
+    "verdict": "watching",
+    "note": "Marc Köhlbrugge’s practical skill library for coding agents, covering Rails, product design, and how agents hand work back.",
+    "status_date": "2026-11-30"
   }
 ]
