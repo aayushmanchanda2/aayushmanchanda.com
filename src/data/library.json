@@ -6498,5 +6498,14 @@
         "Review the changes and update the schema as the workflow evolves."
       ]
     }
+  },
+  {
+    "slug": "undiscovered-mountains-hue",
+    "title": "Undiscovered Mountains — Hue",
+    "url": "https://hue.run/undiscovered-mountains",
+    "domain": "hue.run",
+    "saved_date": "2026-11-30",
+    "kind": "article",
+    "note": "Josh Le argues that the best work comes from choosing a problem you genuinely care about, especially as AI redraws the obvious career paths."
   }
 ]

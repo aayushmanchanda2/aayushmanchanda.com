@@ -6213,5 +6213,105 @@
       "radius": []
     },
     "collections": []
+  },
+  {
+    "slug": "hue-simulations-for-ai-agents",
+    "title": "Hue",
+    "url": "https://hue.run/",
+    "domain": "hue.run",
+    "saved_date": "2026-11-30",
+    "shot": "/shots/hue-simulations-for-ai-agents.webp",
+    "palette": [
+      "#fcfcfc",
+      "#b0afb6",
+      "#d3d2ce",
+      "#8b946c",
+      "#6d7850",
+      "#501a52"
+    ],
+    "design": {
+      "read_date": "2026-11-30",
+      "colors": [
+        {
+          "name": "background",
+          "hex": "#ffffff"
+        },
+        {
+          "name": "surface",
+          "hex": "#f5f5f5"
+        },
+        {
+          "name": "text",
+          "hex": "#555551"
+        },
+        {
+          "name": "text-muted",
+          "hex": "#73736f"
+        }
+      ],
+      "type": [
+        {
+          "name": "heading",
+          "fontFamily": "apfelGrotezk",
+          "fontSize": "32px",
+          "fontWeight": "500",
+          "lineHeight": "40px",
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "body",
+          "fontFamily": "apfelGrotezk",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "label",
+          "fontFamily": "apfelGrotezk",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "letterSpacing": "normal"
+        }
+      ],
+      "spacing": [
+        {
+          "name": "6px",
+          "value": "6px"
+        },
+        {
+          "name": "2",
+          "value": "8px"
+        },
+        {
+          "name": "3",
+          "value": "12px"
+        },
+        {
+          "name": "4",
+          "value": "16px"
+        },
+        {
+          "name": "5",
+          "value": "20px"
+        }
+      ],
+      "radius": [
+        {
+          "name": "card",
+          "value": "1px"
+        },
+        {
+          "name": "card-2",
+          "value": "2px"
+        },
+        {
+          "name": "card-3",
+          "value": "4px"
+        }
+      ]
+    },
+    "collections": []
   }
 ]

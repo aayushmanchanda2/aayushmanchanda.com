@@ -1651,5 +1651,14 @@
     "verdict": "watching",
     "note": "Sentry's Warden runs AI code reviews locally or in GitHub Actions, with configurable skills for security and code quality.",
     "status_date": "2026-11-27"
+  },
+  {
+    "slug": "preflight-sh",
+    "name": "Preflight.sh",
+    "url": "https://preflight.sh/",
+    "category": "unsorted",
+    "verdict": "watching",
+    "note": "A local, MIT-licensed CLI that scans codebases before deploys for leaked secrets, missing environment variables, expired certificates, and broken metadata.",
+    "status_date": "2026-11-30"
   }
 ]
