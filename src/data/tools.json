@@ -1669,5 +1669,50 @@
     "verdict": "watching",
     "note": "Marc Köhlbrugge’s practical skill library for coding agents, covering Rails, product design, and how agents hand work back.",
     "status_date": "2026-11-30"
+  },
+  {
+    "slug": "open-diagram",
+    "name": "open-diagram",
+    "url": "https://www.tenex.co/skills/open-diagram",
+    "category": "unsorted",
+    "verdict": "watching",
+    "note": "Saved from Raindrop. Not tested yet.",
+    "status_date": "2026-12-02"
+  },
+  {
+    "slug": "outtrue",
+    "name": "Outtrue",
+    "url": "https://jakub.kr/outtrue",
+    "category": "unsorted",
+    "verdict": "watching",
+    "note": "Oxlint rules that keep agents inside your design system by enforcing tokens, component boundaries, imports and composition.",
+    "status_date": "2026-12-02"
+  },
+  {
+    "slug": "starsling-fast-github-actions-runners",
+    "name": "StarSling",
+    "url": "https://starsling.dev/",
+    "category": "unsorted",
+    "verdict": "watching",
+    "note": "A drop-in replacement for GitHub-hosted Actions runners that pairs faster compute with agents that open CI optimization PRs.",
+    "status_date": "2026-12-02"
+  },
+  {
+    "slug": "intent-ui-component-catalog",
+    "name": "intent-ui.com",
+    "url": "https://intent-ui.com/docs/components",
+    "category": "unsorted",
+    "verdict": "watching",
+    "note": "Saved from Raindrop. Not tested yet.",
+    "status_date": "2026-12-02"
+  },
+  {
+    "slug": "truffle1-a-computer-shaped-by-you",
+    "name": "Truffle¹",
+    "url": "https://truffle.net/",
+    "category": "unsorted",
+    "verdict": "watching",
+    "note": "Saved from Raindrop. Not tested yet.",
+    "status_date": "2026-12-02"
   }
 ]
