@@ -6572,7 +6572,26 @@
     "domain": "oneusefulthing.org",
     "saved_date": "2026-12-03",
     "kind": "article",
-    "note": "Ethan Mollick explains why individual AI gains stall at the company level and maps four ways organizations can make AI multiplayer."
+    "note": "Ethan Mollick explains why individual AI gains stall at the company level and maps four ways organizations can make AI multiplayer.",
+    "tldr": "Mollick argues AI remains single-player inside companies and proposes four multiplayer models for turning individual gains into organizational advantage.",
+    "highlights": [
+      {
+        "text": "Today, a company where 10,000 people each have a powerful AI simply has 10,000 private AI accounts. There is no organizational advantage.",
+        "note": "Individual access does not create shared organizational capability.",
+        "color": "amber"
+      }
+    ],
+    "excerpt": "I keep hearing the same story when I speak to executives at companies that have aggressively adopted AI, whether at a giant manufacturer in the Midwest, a software firm in California, a consultancy in Europe, or a bank on the East Coast. Inside almost every company, a few teams of two or three people have quietly become ten to a hundred times more productive with AI than they were even a year ago.",
+    "block": {
+      "best_for": "Leaders deciding how AI should change team structure and coordination.",
+      "tip": "Decide whether AI is a participant or shared infrastructure, then whether the change is sustaining or disruptive.",
+      "needs": [],
+      "start_here": [
+        "Map AI use as an entity or a tool.",
+        "Choose sustaining or disruptive change.",
+        "Place the approach in the matching quadrant."
+      ]
+    }
   },
   {
     "slug": "introducing-crawl-in-firecrawl-local",
