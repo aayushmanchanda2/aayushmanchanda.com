@@ -6646,6 +6646,30 @@
     "domain": "capy.ai",
     "saved_date": "2026-12-03",
     "kind": "article",
-    "note": "A live benchmark of frontier models on finding bugs in large, real-world pull requests, with bugs found and cost per PR side by side."
+    "note": "A live benchmark of frontier models on finding bugs in large, real-world pull requests, with bugs found and cost per PR side by side.",
+    "tldr": "Capy benchmarks frontier models on bug detection in large real-world pull requests, comparing bugs found with cost per PR.",
+    "highlights": [
+      {
+        "text": "Measuring frontier models on bug detection in large, real-world pull requests.",
+        "note": "The benchmark uses substantial production-style review tasks rather than small coding exercises.",
+        "color": "amber"
+      },
+      {
+        "text": "GPT-6.2 Sol xhigh: 2.70 ±0.38 bugs per PR, $0.42 per PR",
+        "note": "The leaderboard exposes detection and price together.",
+        "color": "blue"
+      }
+    ],
+    "excerpt": "Measuring frontier models on bug detection in large, real-world pull requests.",
+    "block": {
+      "best_for": "Engineering teams choosing a model for pull request review.",
+      "tip": "Filter by effort or price and compare bugs found against cost per PR.",
+      "needs": [],
+      "start_here": [
+        "Choose an effort or price filter.",
+        "Compare bugs found per PR.",
+        "Check price per PR before selecting a model."
+      ]
+    }
   }
 ]
