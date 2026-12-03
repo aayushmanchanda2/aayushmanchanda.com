@@ -6541,7 +6541,29 @@
     "domain": "loyal.ai",
     "saved_date": "2026-12-03",
     "kind": "article",
-    "note": "A local-first personal AI for email, calendar, meeting notes, dictation and errands, with sensitive data kept on your computer."
+    "note": "A local-first personal AI for email, calendar, meeting notes, dictation and errands, with sensitive data kept on your computer.",
+    "tldr": "Loyal AI is a local personal assistant for email, calendar, meeting notes, dictation and errands, with data kept on-device.",
+    "highlights": [
+      {
+        "text": "Your own AI for email, calendar, meeting notes, dictation and errands. He runs on your computer, so nothing leaves the house.",
+        "note": "The product keeps its personal context and work on the user's computer.",
+        "color": "amber"
+      }
+    ],
+    "excerpt": "Your own AI for email, calendar, meeting notes, dictation and errands. He runs on your computer, so nothing leaves the house.",
+    "block": {
+      "best_for": "People who want a local assistant for personal and sensitive tasks.",
+      "tip": "Keep approval in the loop for doctor, prescription and tax tasks.",
+      "needs": [
+        "A computer",
+        "An invite to the beta"
+      ],
+      "start_here": [
+        "Join the invite-only beta.",
+        "Try email, calendar or meeting notes.",
+        "Let it prepare the next step for your approval."
+      ]
+    }
   },
   {
     "slug": "the-organizational-ai-gap",
