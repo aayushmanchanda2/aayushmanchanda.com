@@ -6533,5 +6533,65 @@
         "Check whether the work matters more as the world approaches AGI."
       ]
     }
+  },
+  {
+    "slug": "loyal-ai",
+    "title": "Loyal AI",
+    "url": "https://loyal.ai/",
+    "domain": "loyal.ai",
+    "saved_date": "2026-12-03",
+    "kind": "article",
+    "note": "A local-first personal AI for email, calendar, meeting notes, dictation and errands, with sensitive data kept on your computer."
+  },
+  {
+    "slug": "the-organizational-ai-gap",
+    "title": "The Organizational AI Gap",
+    "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "domain": "oneusefulthing.org",
+    "saved_date": "2026-12-03",
+    "kind": "article",
+    "note": "Ethan Mollick explains why individual AI gains stall at the company level and maps four ways organizations can make AI multiplayer."
+  },
+  {
+    "slug": "introducing-crawl-in-firecrawl-local",
+    "title": "Introducing crawl in Firecrawl Local. Agents can now crawl…",
+    "url": "https://x.com/firecrawl/status/2128169597937266930?a=hM4eUO97ng5pGXdkuLA&s=12",
+    "domain": "x.com",
+    "saved_date": "2026-12-03",
+    "kind": "post",
+    "note": "@firecrawl: Introducing crawl in Firecrawl Local. Agents can now crawl entire websites in milliseconds. - 20x faster Rust crawl (vs self-hosted) - 100 pages in 550ms - 9x less memory at peak - 100% open source Compatible out of the box with all of our MCP & SDKs. github.com/firecrawl/fire…",
+    "post": {
+      "id": "2128169597937266930",
+      "author": "Firecrawl",
+      "handle": "firecrawl",
+      "date": "2026-12-02",
+      "text": "Introducing crawl in Firecrawl Local.\n\nAgents can now crawl entire websites in milliseconds.\n\n- 20x faster Rust crawl (vs self-hosted)\n- 100 pages in 550ms\n- 9x less memory at peak\n- 100% open source\n\nCompatible out of the box with all of our MCP & SDKs.\n\ngithub.com/firecrawl/fire…",
+      "avatar": "/posts/2128169597937266930/avatar.webp",
+      "links": [
+        {
+          "text": "github.com/firecrawl/fire…",
+          "href": "https://github.com/firecrawl/firecrawl"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "/posts/2128169597937266930/1.mp4",
+          "poster": "/posts/2128169597937266930/1-poster.webp",
+          "w": 1920,
+          "h": 1080
+        }
+      ]
+    },
+    "media_retrieved": "2026-12-03"
+  },
+  {
+    "slug": "frontier-review",
+    "title": "Frontier Review",
+    "url": "https://capy.ai/research/frontier-review",
+    "domain": "capy.ai",
+    "saved_date": "2026-12-03",
+    "kind": "article",
+    "note": "A live benchmark of frontier models on finding bugs in large, real-world pull requests, with bugs found and cost per PR side by side."
   }
 ]
