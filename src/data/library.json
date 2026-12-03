@@ -6595,7 +6595,7 @@
   },
   {
     "slug": "introducing-crawl-in-firecrawl-local",
-    "title": "Introducing crawl in Firecrawl Local. Agents can now crawl…",
+    "title": "Firecrawl Local adds fast open-source crawling",
     "url": "https://x.com/firecrawl/status/2128169597937266930?a=hM4eUO97ng5pGXdkuLA&s=12",
     "domain": "x.com",
     "saved_date": "2026-12-03",
@@ -6624,7 +6624,20 @@
         }
       ]
     },
-    "media_retrieved": "2026-12-03"
+    "media_retrieved": "2026-12-03",
+    "tldr": "Firecrawl Local adds open-source Rust crawling that claims 100 pages in 550 ms, 20x faster with 9x less peak memory.",
+    "block": {
+      "best_for": "Agents that need to crawl entire websites locally.",
+      "tip": "Use the crawler through Firecrawl's existing MCP and SDK integrations.",
+      "needs": [
+        "Firecrawl Local"
+      ],
+      "start_here": [
+        "Run a crawl on a website.",
+        "Measure pages per second and peak memory.",
+        "Connect it through an existing MCP or SDK."
+      ]
+    }
   },
   {
     "slug": "frontier-review",
