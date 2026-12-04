@@ -6679,7 +6679,34 @@
     "domain": "hatchery.build",
     "saved_date": "2026-12-04",
     "kind": "article",
-    "note": "Agentic search over an immutable event log beats specialized memory systems by preserving evidence until retrieval time."
+    "note": "Agentic search over an immutable event log beats specialized memory systems by preserving evidence until retrieval time.",
+    "tldr": "Agentic SQL and search over immutable event logs match or beat specialized memory systems while preserving information that early compression can lose.",
+    "highlights": [
+      {
+        "text": "Allowing an agent to run SQL queries and search over its own event log beats or matches specialised memory systems in all major memory benchmarks and scales with model intelligence.",
+        "note": "Search preserves task-relevant detail until the agent knows what it needs.",
+        "color": "amber"
+      },
+      {
+        "text": "We argue that memory systems lose valuable task-relevant information during compression. In contrast, agentic search over an event log defers compression until query time.",
+        "note": "The design shifts compression from storage time to query time.",
+        "color": "blue"
+      }
+    ],
+    "excerpt": "Models have anterograde amnesia. They can't form long term memories, and their state of the world is frozen to a training cutoff. To maintain context across sessions, we engineer memory systems that encode and retrieve information from the past.",
+    "block": {
+      "best_for": "Agent builders choosing a long-term memory architecture.",
+      "tip": "Keep an immutable event log and let the agent query it at runtime instead of relying only on compressed summaries.",
+      "needs": [
+        "An event log",
+        "SQL or search access for the agent"
+      ],
+      "start_here": [
+        "Store agent events in an immutable log",
+        "Expose SQL and search tools",
+        "Add derived views without replacing the source log"
+      ]
+    }
   },
   {
     "slug": "loopback-a-unified-inbox-for-every-agent-you-run",
