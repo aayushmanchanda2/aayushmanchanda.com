@@ -6313,5 +6313,117 @@
       ]
     },
     "collections": []
+  },
+  {
+    "slug": "outset-the-ai-native-customer-understanding-platform",
+    "title": "Outset",
+    "url": "https://outset.ai/",
+    "domain": "outset.ai",
+    "saved_date": "2026-12-04",
+    "shot": "/shots/outset-the-ai-native-customer-understanding-platform.webp",
+    "palette": [
+      "#030303",
+      "#f6f8fa",
+      "#2a1639",
+      "#ad9bf3",
+      "#8976cd",
+      "#adaaae"
+    ],
+    "design": {
+      "read_date": "2026-12-04",
+      "colors": [
+        {
+          "name": "background",
+          "hex": "#fbfbfb"
+        },
+        {
+          "name": "surface",
+          "hex": "#030303"
+        },
+        {
+          "name": "text",
+          "hex": "#080808"
+        },
+        {
+          "name": "text-muted",
+          "hex": "#636363"
+        },
+        {
+          "name": "accent",
+          "hex": "#0000ee"
+        },
+        {
+          "name": "border",
+          "hex": "#ae9df4"
+        }
+      ],
+      "type": [
+        {
+          "name": "heading",
+          "fontFamily": "Items Text Regular",
+          "fontSize": "42px",
+          "fontWeight": "400",
+          "lineHeight": "52.5px",
+          "letterSpacing": "-0.84px"
+        },
+        {
+          "name": "body",
+          "fontFamily": "DM Sans",
+          "fontSize": "17px",
+          "fontWeight": "400",
+          "lineHeight": "22.1px",
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "label",
+          "fontFamily": "DM Sans",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "22.4px",
+          "letterSpacing": "normal"
+        }
+      ],
+      "spacing": [
+        {
+          "name": "2",
+          "value": "8px"
+        },
+        {
+          "name": "10px",
+          "value": "10px"
+        },
+        {
+          "name": "4",
+          "value": "16px"
+        },
+        {
+          "name": "5",
+          "value": "20px"
+        },
+        {
+          "name": "6",
+          "value": "24px"
+        }
+      ],
+      "radius": [
+        {
+          "name": "card",
+          "value": "1px"
+        },
+        {
+          "name": "card-2",
+          "value": "4px"
+        },
+        {
+          "name": "image",
+          "value": "100px"
+        },
+        {
+          "name": "full",
+          "value": "9999px"
+        }
+      ]
+    },
+    "collections": []
   }
 ]

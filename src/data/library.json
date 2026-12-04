@@ -6671,5 +6671,67 @@
         "Check price per PR before selecting a model."
       ]
     }
+  },
+  {
+    "slug": "the-bitter-lesson-for-agent-memory",
+    "title": "The bitter lesson for agent memory",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "domain": "hatchery.build",
+    "saved_date": "2026-12-04",
+    "kind": "article",
+    "note": "Agentic search over an immutable event log beats specialized memory systems by preserving evidence until retrieval time."
+  },
+  {
+    "slug": "loopback-a-unified-inbox-for-every-agent-you-run",
+    "title": "i was sick of thinking Claude was making decisions with…",
+    "url": "https://x.com/____zee___/status/2128260811558727820?a=zTMZsMDK-1HXoysqVGM&s=12",
+    "domain": "x.com",
+    "saved_date": "2026-12-04",
+    "kind": "post",
+    "note": "@____zee___: i was sick of thinking Claude was making decisions with out me, to find out he'd asked me 7 walls of text and 30 minutes ago... meet Loopback, a single, unified inbox for EVERY agent you run, cloud, local, coding, personal... rather than a new place to get blasted with the same",
+    "post": {
+      "id": "2128260811558727820",
+      "author": "ZEE",
+      "handle": "____zee___",
+      "date": "2026-12-02",
+      "text": "i was sick of thinking Claude was making decisions with out me, to find out he'd asked me 7 walls of text and 30 minutes ago...\n\nmeet Loopback, a single, unified inbox for EVERY agent you run, cloud, local, coding, personal...\n\nrather than a new place to get blasted with the same",
+      "avatar": "/posts/2128260811558727820/avatar.webp",
+      "quoted": {
+        "id": "2128256799312662989",
+        "author": "Loopback",
+        "handle": "LoopbackTools",
+        "date": "2026-12-02",
+        "text": "Let your agents get the best out of you...\n\nEvery question, with an intuitive way to answer\n\nWhether you use Claude, Codex or Gemini, Loopback is for you AND your agents\n\nTake back control...\n\nCloud or local agents, one unified inbox\n\nYour agents wait for you with MCP Tasks",
+        "avatar": "/posts/2128256799312662989/avatar.webp",
+        "media": [
+          {
+            "type": "video",
+            "src": "/posts/2128256799312662989/1.mp4",
+            "poster": "/posts/2128256799312662989/1-poster.webp",
+            "w": 1920,
+            "h": 1080
+          }
+        ]
+      }
+    },
+    "media_retrieved": "2026-12-04"
+  },
+  {
+    "slug": "introducing-tanstack-oracles",
+    "title": "Introducing TanStack Oracles",
+    "url": "https://tanstack.com/blog/introducing-tanstack-oracles",
+    "domain": "tanstack.com",
+    "saved_date": "2026-12-04",
+    "kind": "article",
+    "note": "Kyle Mathews introduces a framework that turns expected software behavior into property, model, fuzz and mutation checks for coding agents to find bugs."
+  },
+  {
+    "slug": "self-driving-growth",
+    "title": "Self-driving growth",
+    "url": "https://github.com/KylonAI/self-driving-growth",
+    "domain": "github.com",
+    "saved_date": "2026-12-04",
+    "kind": "article",
+    "note": "Kylon's open-source agent workflows cover launches, creator outreach, trend monitoring, search, ads and reporting, with humans approving outbound work."
   }
 ]
