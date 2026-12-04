@@ -6710,7 +6710,7 @@
   },
   {
     "slug": "loopback-a-unified-inbox-for-every-agent-you-run",
-    "title": "i was sick of thinking Claude was making decisions with…",
+    "title": "Loopback unifies every agent's questions",
     "url": "https://x.com/____zee___/status/2128260811558727820?a=zTMZsMDK-1HXoysqVGM&s=12",
     "domain": "x.com",
     "saved_date": "2026-12-04",
@@ -6741,7 +6741,21 @@
         ]
       }
     },
-    "media_retrieved": "2026-12-04"
+    "media_retrieved": "2026-12-04",
+    "tldr": "Loopback puts questions from cloud and local agents into one inbox, with MCP tasks so people can answer and unblock them.",
+    "block": {
+      "best_for": "People running several coding or personal agents who miss questions across sessions.",
+      "tip": "Route agent questions into one inbox so blocked agents are visible before they go stale.",
+      "needs": [
+        "Claude, Codex, Gemini, or another agent",
+        "Loopback MCP Tasks"
+      ],
+      "start_here": [
+        "Connect one agent",
+        "Route its questions to Loopback",
+        "Answer from the unified inbox"
+      ]
+    }
   },
   {
     "slug": "introducing-tanstack-oracles",
