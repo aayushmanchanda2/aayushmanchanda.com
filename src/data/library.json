@@ -6801,6 +6801,20 @@
     "domain": "github.com",
     "saved_date": "2026-12-04",
     "kind": "article",
-    "note": "Kylon's open-source agent workflows cover launches, creator outreach, trend monitoring, search, ads and reporting, with humans approving outbound work."
+    "note": "Kylon's open-source agent workflows cover launches, creator outreach, trend monitoring, search, ads and reporting, with humans approving outbound work.",
+    "tldr": "An MIT-licensed set of agent Skills and automation templates for launches, creators, monitoring, search, ads, and growth reporting with human approval.",
+    "block": {
+      "best_for": "Growth teams or agencies building approval-gated automations.",
+      "tip": "Start with one module and keep human approval on outbound actions.",
+      "needs": [
+        "An agent runtime",
+        "The accounts for the workflow you choose"
+      ],
+      "start_here": [
+        "Choose one module",
+        "Review its Skills, templates, prompts, and tested notes",
+        "Keep agents drafting and checking while a person approves and sends"
+      ]
+    }
   }
 ]
