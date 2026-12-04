@@ -6824,6 +6824,28 @@
     "domain": "karlkoch.me",
     "saved_date": "2026-12-04",
     "kind": "article",
-    "note": "Karl Koch’s router picks the right design-engineering skills and orders them around the job you describe, so an agent can start from the work instead of a manual playbook."
+    "note": "Karl Koch’s router picks the right design-engineering skills and orders them around the job you describe, so an agent can start from the work instead of a manual playbook.",
+    "tldr": "kstack routes a plain-language design task through the d×e skills in the order that fits the job.",
+    "highlights": [
+      {
+        "text": "Describe the work in the words you’d ordinarily use and it chooses one route through the skills.",
+        "note": "The task description selects the playbook and sequence.",
+        "color": "amber"
+      }
+    ],
+    "excerpt": "I’ve been making the d×e skills so I can give an agent more specific guidance about the design work I’m asking it to do. That works nicely when I already know I want to talk about how an interaction moves, or whether a component belongs in the design system. It gets a little awkward when what I’ve got is a settings page and the feeling that something about it is harder to use than it should be.",
+    "block": {
+      "best_for": "Choosing the right sequence of d×e skills for a specific design task.",
+      "tip": "Describe the job the way you would describe it to a colleague, then let kstack choose the route.",
+      "needs": [
+        "The d×e skill collection",
+        "A design task, screenshot, or relevant code"
+      ],
+      "start_here": [
+        "Install the full collection from the kstack guide.",
+        "Describe the next design task in ordinary language.",
+        "Give it the screenshot, relevant code, or work you have so far."
+      ]
+    }
   }
 ]
