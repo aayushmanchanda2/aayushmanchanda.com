@@ -6750,7 +6750,35 @@
     "domain": "tanstack.com",
     "saved_date": "2026-12-04",
     "kind": "article",
-    "note": "Kyle Mathews introduces a framework that turns expected software behavior into property, model, fuzz and mutation checks for coding agents to find bugs."
+    "note": "Kyle Mathews introduces a framework that turns expected software behavior into property, model, fuzz and mutation checks for coding agents to find bugs.",
+    "tldr": "TanStack Oracles lets coding agents define expected behavior, test implementations against it, find bugs, and preserve checks as code changes.",
+    "highlights": [
+      {
+        "text": "It helps coding agents find bugs, compare implementations with independent models, and improve the checks as you learn more about your code.",
+        "note": "The checks evolve with the team's understanding of intended behavior.",
+        "color": "amber"
+      },
+      {
+        "text": "How do we know these changes are correct? How do we know they actually do what we wanted? We can't keep scaling line-by-line human review to match what agents can generate.",
+        "note": "Oracles targets the verification bottleneck created by faster code generation.",
+        "color": "blue"
+      }
+    ],
+    "excerpt": "I'm excited to share an early preview of TanStack Oracles, a framework that helps developers define how software should behave and tests real implementations against those requirements. It helps coding agents find bugs, compare implementations with independent models, and improve the checks as you learn more about your code.",
+    "block": {
+      "best_for": "Developers using coding agents to verify behavior across changing implementations.",
+      "tip": "Start from one behavior the software should preserve, then let the agent search for a case that breaks it.",
+      "needs": [
+        "A repository you know well",
+        "A coding agent",
+        "@tanstack/oracles"
+      ],
+      "start_here": [
+        "Choose one behavior to preserve",
+        "Compare the expectation with the implementation",
+        "Turn a finding into a fix and regression test"
+      ]
+    }
   },
   {
     "slug": "self-driving-growth",
