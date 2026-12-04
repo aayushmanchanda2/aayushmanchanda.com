@@ -1732,5 +1732,14 @@
     "verdict": "watching",
     "note": "A component model for building agent harnesses from state machines projected over an immutable event log.",
     "status_date": "2026-12-04"
+  },
+  {
+    "slug": "startup-credits-5-million-in-free-credits-for-your-startup",
+    "name": "Startup Credits",
+    "url": "https://startupcredits.fyi/",
+    "category": "unsorted",
+    "verdict": "watching",
+    "note": "Saved from Raindrop. Not tested yet.",
+    "status_date": "2026-12-04"
   }
 ]

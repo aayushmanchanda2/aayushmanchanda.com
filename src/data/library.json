@@ -6816,5 +6816,14 @@
         "Keep agents drafting and checking while a person approves and sends"
       ]
     }
+  },
+  {
+    "slug": "introducing-kstack",
+    "title": "Introducing kstack",
+    "url": "https://karlkoch.me/writing/introducing-kstack/",
+    "domain": "karlkoch.me",
+    "saved_date": "2026-12-04",
+    "kind": "article",
+    "note": "Karl Koch’s router picks the right design-engineering skills and orders them around the job you describe, so an agent can start from the work instead of a manual playbook."
   }
 ]
