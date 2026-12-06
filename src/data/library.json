@@ -6855,6 +6855,33 @@
     "domain": "getquotient.ai",
     "saved_date": "2026-12-06",
     "kind": "article",
-    "note": "An agent-native B2B marketing platform that connects to Claude, ChatGPT, or Grok to run campaigns, content, events, and CRM-linked analytics."
+    "note": "An agent-native B2B marketing platform that connects to Claude, ChatGPT, or Grok to run campaigns, content, events, and CRM-linked analytics.",
+    "tldr": "Quotient lets AI agents run B2B campaigns, email, social, events, lead scoring, and CRM-linked analytics from one marketing platform.",
+    "highlights": [
+      {
+        "text": "Plug it into Claude, ChatGPT, or Grok to run email, social, your blog, and events, synced with your CRM and measured end to end.",
+        "note": "The agent works across channels while keeping campaign results tied to the CRM.",
+        "color": "amber"
+      },
+      {
+        "text": "Quotient gives your agent the tools to run B2B marketing: a lead database, workflows, lead scoring, analytics, and more.",
+        "note": "It combines campaign execution with lead management and measurement.",
+        "color": "blue"
+      }
+    ],
+    "excerpt": "Quotient is the inbound marketing platform for B2B teams, built for your agent. Plug it into Claude, ChatGPT, or Grok to run email, social, your blog, and events, synced with your CRM and measured end to end.",
+    "block": {
+      "best_for": "B2B teams that want an AI agent to run inbound marketing across channels.",
+      "tip": "Use it across the full lifecycle, from content and events to lead scoring and sales hand-off.",
+      "needs": [
+        "Claude, ChatGPT, or Grok",
+        "A connected CRM"
+      ],
+      "start_here": [
+        "Connect Quotient to your AI agent and CRM.",
+        "Choose a campaign, event, or content workflow.",
+        "Track results through analytics and lead scoring."
+      ]
+    }
   }
 ]
