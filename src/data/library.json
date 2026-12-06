@@ -6847,5 +6847,14 @@
         "Give it the screenshot, relevant code, or work you have so far."
       ]
     }
+  },
+  {
+    "slug": "quotient-ai-native-marketing-platform-for-b2b-teams",
+    "title": "Quotient | AI-Native Marketing Platform for B2B Teams",
+    "url": "https://www.getquotient.ai/",
+    "domain": "getquotient.ai",
+    "saved_date": "2026-12-06",
+    "kind": "article",
+    "note": "An agent-native B2B marketing platform that connects to Claude, ChatGPT, or Grok to run campaigns, content, events, and CRM-linked analytics."
   }
 ]

@@ -1741,5 +1741,23 @@
     "verdict": "watching",
     "note": "Saved from Raindrop. Not tested yet.",
     "status_date": "2026-12-04"
+  },
+  {
+    "slug": "animated-react-components-free-framer-motion-ui-beui",
+    "name": "beUI",
+    "url": "https://beui.dev/components/motion",
+    "category": "unsorted",
+    "verdict": "watching",
+    "note": "Free, open-source animated React components built with Motion and Tailwind, with TypeScript source you can copy and customize.",
+    "status_date": "2026-12-06"
+  },
+  {
+    "slug": "vmpal-virtual-machines-for-apple-silicon-and-ai-agents",
+    "name": "VMPal",
+    "url": "https://vmpal.com/",
+    "category": "unsorted",
+    "verdict": "watching",
+    "note": "Saved from Raindrop. Not tested yet.",
+    "status_date": "2026-12-06"
   }
 ]
