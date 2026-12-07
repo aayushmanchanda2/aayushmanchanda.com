@@ -1768,5 +1768,14 @@
     "verdict": "watching",
     "note": "Saved from Raindrop. Not tested yet.",
     "status_date": "2026-12-06"
+  },
+  {
+    "slug": "detent-ui-components",
+    "name": "Detent UI Components",
+    "url": "https://detentui.com/components",
+    "category": "unsorted",
+    "verdict": "watching",
+    "note": "A collection of 43 live React components for shadcn, covering agent interfaces, data, inputs, product essentials and marketing pages.",
+    "status_date": "2026-12-07"
   }
 ]
