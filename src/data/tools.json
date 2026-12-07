@@ -1777,5 +1777,14 @@
     "verdict": "watching",
     "note": "A collection of 43 live React components for shadcn, covering agent interfaces, data, inputs, product essentials and marketing pages.",
     "status_date": "2026-12-07"
+  },
+  {
+    "slug": "hark-api-docs-notifications-approvals-and-live-activities",
+    "name": "Hark API Docs",
+    "url": "https://hark.fyi/docs",
+    "category": "unsorted",
+    "verdict": "watching",
+    "note": "Hark turns webhooks from agents, CI jobs, cron scripts, and monitors into branded iPhone notifications, approval prompts, and Live Activities.",
+    "status_date": "2026-12-07"
   }
 ]
