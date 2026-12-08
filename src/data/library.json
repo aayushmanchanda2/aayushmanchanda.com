@@ -6891,6 +6891,34 @@
     "domain": "gist.github.com",
     "saved_date": "2026-12-08",
     "kind": "article",
-    "note": "A practical catalog of AI-generated interface clichés, with rules for cutting decoration that doesn’t clarify state, hierarchy, or action."
+    "note": "A practical catalog of AI-generated interface clichés, with rules for cutting decoration that doesn’t clarify state, hierarchy, or action.",
+    "tldr": "birep catalogs common AI-generated UI clichés and argues every visual choice should clarify state, hierarchy, or action, or be removed.",
+    "highlights": [
+      {
+        "text": "If an element does not help a user understand what the tool does, where they are, or what action to take next, it is visual noise.",
+        "note": "The test behind the whole catalog",
+        "color": "amber"
+      },
+      {
+        "text": "If a design choice only exists to announce that the creator knew how to make it, delete it.",
+        "note": "The summary rule",
+        "color": "blue"
+      }
+    ],
+    "excerpt": "This guide outlines why models generate UI slop, catalogues the loudest smells, and provides practical rules for building restrained, human-grade interfaces.",
+    "block": {
+      "best_for": "Anyone reviewing AI-generated interfaces for generic decoration and copy.",
+      "tip": "Ask whether every animation, badge, gradient, border, and line of copy clarifies state, hierarchy, or the next action. If not, cut it.",
+      "needs": [],
+      "prompt": {
+        "text": "Audit this interface for unmotivated decoration, fake telemetry, context leakage, generic AI copy, card nesting, and emoji overuse. For each issue, explain what user need it fails to serve and propose the smallest fix.",
+        "ours": true
+      },
+      "start_here": [
+        "Remove decorative eyebrows and status badges that communicate no real state.",
+        "Replace marketing filler with literal labels and task-focused copy.",
+        "Use spacing and type hierarchy before adding another card or border."
+      ]
+    }
   }
 ]
