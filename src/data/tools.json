@@ -1786,5 +1786,14 @@
     "verdict": "watching",
     "note": "Hark turns webhooks from agents, CI jobs, cron scripts, and monitors into branded iPhone notifications, approval prompts, and Live Activities.",
     "status_date": "2026-12-07"
+  },
+  {
+    "slug": "free-social-api-reddit-tiktok-and-youtube-for-your-agent-0-m",
+    "name": "Monid",
+    "url": "https://monid.ai/lp/free-social-api?utm_source=freeapi.so",
+    "category": "unsorted",
+    "verdict": "watching",
+    "note": "Saved from Raindrop. Not tested yet.",
+    "status_date": "2026-12-08"
   }
 ]

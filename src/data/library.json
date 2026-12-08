@@ -6883,5 +6883,14 @@
         "Track results through analytics and lead scoring."
       ]
     }
+  },
+  {
+    "slug": "llm-ui-smells-how-to-avoid-them",
+    "title": "LLM UI Smells & How to Avoid Them",
+    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "domain": "gist.github.com",
+    "saved_date": "2026-12-08",
+    "kind": "article",
+    "note": "A practical catalog of AI-generated interface clichés, with rules for cutting decoration that doesn’t clarify state, hierarchy, or action."
   }
 ]
