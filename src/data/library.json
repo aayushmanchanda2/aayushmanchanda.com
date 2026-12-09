@@ -6963,6 +6963,33 @@
     "domain": "cloud.google.com",
     "saved_date": "2026-12-09",
     "kind": "article",
-    "note": "Google’s practical guide to Nano Banana 3, covering reliable prompts, precise edits, transparent cutouts, layered files, brand control, and long editing sessions."
+    "note": "Google’s practical guide to Nano Banana 3, covering reliable prompts, precise edits, transparent cutouts, layered files, brand control, and long editing sessions.",
+    "tldr": "Google’s guide explains reliable Nano Banana 3 prompts for precise edits, transparent assets, layered files, brand control, long sessions, and 8K output.",
+    "highlights": [
+      {
+        "text": "End every edit with a keep clause: Name what must stay identical (\"Keep the architecture, lighting, rug, and camera angle unchanged. Change nothing else.\").",
+        "note": "A keep clause reduces drift in parts of the image that should not change.",
+        "color": "amber"
+      },
+      {
+        "text": "Branch from an approved master, then upscale last: Draft at 1K–2K, branch variants in 1–2 hops from your sharpest master instead of long chains, and finish with upscaling.",
+        "note": "Short branches preserve quality better than long edit chains.",
+        "color": "blue"
+      }
+    ],
+    "excerpt": "Our earlier guide shared best practices for creating compelling images with Nano Banana 2 and Nano Banana Pro. Now, Nano Banana 3 is our best image model yet, built to give creatives more precision and control, including understanding individual objects, depth layers, typography, and brand details inside an image.",
+    "block": {
+      "best_for": "Creative teams using Nano Banana 3 for controlled image generation and editing",
+      "tip": "Make one change per turn, name what must stay fixed, and branch from an approved master before upscaling.",
+      "needs": [
+        "Nano Banana 3 access",
+        "A base image or clear scene brief"
+      ],
+      "start_here": [
+        "Write a narrative scene with subject, action, context, composition, and style",
+        "Target one element and add a keep clause",
+        "Draft at 1K or 2K, then upscale the approved result"
+      ]
+    }
   }
 ]
