@@ -6928,7 +6928,33 @@
     "domain": "blog.google",
     "saved_date": "2026-12-09",
     "kind": "article",
-    "note": "Google’s image model adds object-level edits, transparent backgrounds, editable layers, exact color and font control, and stronger consistency across multi-turn work."
+    "note": "Google’s image model adds object-level edits, transparent backgrounds, editable layers, exact color and font control, and stronger consistency across multi-turn work.",
+    "tldr": "Nano Banana 3 adds object-level edits, transparent backgrounds, layered outputs, exact color and font control, stronger consistency, and upscaling to 8K.",
+    "highlights": [
+      {
+        "text": "Nano Banana 3 has a better understanding of what's in an image. It recognizes the individual objects, subjects and details, and can separate them into distinct pieces.",
+        "note": "Individual elements can be edited without rebuilding the entire image.",
+        "color": "amber"
+      },
+      {
+        "text": "Refine your scene step by step. The model follows evolving requests more closely while the rest of the composition stays the same.",
+        "note": "Multi-turn edits are designed to preserve the existing composition.",
+        "color": "blue"
+      }
+    ],
+    "excerpt": "Nano Banana 3 lets you tweak, build, and polish your work step by step. Swap a poster headline without breaking the layout, move a product while the lighting adjusts automatically, recolor an asset with exact hex codes, or export clean logos on transparent backgrounds.",
+    "block": {
+      "best_for": "Designers and builders who need precise, iterative image editing",
+      "tip": "Isolate one object at a time, then refine it while keeping the rest of the scene unchanged.",
+      "needs": [
+        "Gemini app, Google Flow, or Gemini API access"
+      ],
+      "start_here": [
+        "Choose one object to edit in an existing image",
+        "Specify the exact color, font, position, or transparency change",
+        "Refine in multiple turns while keeping the rest unchanged"
+      ]
+    }
   },
   {
     "slug": "the-ultimate-nano-banana-3-prompting-guide",
