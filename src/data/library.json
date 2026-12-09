@@ -6920,5 +6920,23 @@
         "Use spacing and type hierarchy before adding another card or border."
       ]
     }
+  },
+  {
+    "slug": "nano-banana-3-brings-precise-creative-control-to-your-images",
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "domain": "blog.google",
+    "saved_date": "2026-12-09",
+    "kind": "article",
+    "note": "Google’s image model adds object-level edits, transparent backgrounds, editable layers, exact color and font control, and stronger consistency across multi-turn work."
+  },
+  {
+    "slug": "the-ultimate-nano-banana-3-prompting-guide",
+    "title": "The ultimate Nano Banana 3 prompting guide",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+    "domain": "cloud.google.com",
+    "saved_date": "2026-12-09",
+    "kind": "article",
+    "note": "Google’s practical guide to Nano Banana 3, covering reliable prompts, precise edits, transparent cutouts, layered files, brand control, and long editing sessions."
   }
 ]
