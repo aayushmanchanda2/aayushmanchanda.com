@@ -1795,5 +1795,14 @@
     "verdict": "watching",
     "note": "Saved from Raindrop. Not tested yet.",
     "status_date": "2026-12-08"
+  },
+  {
+    "slug": "explore-claude",
+    "name": "Claude",
+    "url": "https://claude.ai/explore",
+    "category": "unsorted",
+    "verdict": "watching",
+    "note": "A public gallery of interactive tools made with Claude, organized into team, creative, and personal use.",
+    "status_date": "2026-12-11"
   }
 ]

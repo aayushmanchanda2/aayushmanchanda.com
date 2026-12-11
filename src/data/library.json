@@ -6991,5 +6991,14 @@
         "Draft at 1K or 2K, then upscale the approved result"
       ]
     }
+  },
+  {
+    "slug": "making-the-internet-faster-shopify-s-90-day-storefront-rende",
+    "title": "Making the internet faster: Shopify’s 90-day Storefront…",
+    "url": "https://shopify.engineering/rust",
+    "domain": "shopify.engineering",
+    "saved_date": "2026-12-11",
+    "kind": "article",
+    "note": "Shopify’s account of using a closed-loop fleet of AI agents to rewrite its storefront renderer in Rust and ship it to 80 billion daily requests."
   }
 ]
