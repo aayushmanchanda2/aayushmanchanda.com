@@ -6994,11 +6994,44 @@
   },
   {
     "slug": "making-the-internet-faster-shopify-s-90-day-storefront-rende",
-    "title": "Making the internet faster: Shopify’s 90-day Storefront…",
+    "title": "Shopify’s 90-day Storefront Renderer rewrite in Rust",
     "url": "https://shopify.engineering/rust",
     "domain": "shopify.engineering",
     "saved_date": "2026-12-11",
     "kind": "article",
-    "note": "Shopify’s account of using a closed-loop fleet of AI agents to rewrite its storefront renderer in Rust and ship it to 80 billion daily requests."
+    "note": "Shopify’s account of using a closed-loop fleet of AI agents to rewrite its storefront renderer in Rust and ship it to 80 billion daily requests.",
+    "tldr": "Shopify used closed-loop AI agents and differential specs to rewrite its storefront renderer in Rust in 90 days, halving CPU use and median latency.",
+    "highlights": [
+      {
+        "text": "Even with a fleet of AI agents, rewriting millions of lines of Ruby in 90 days is no task for blind chance. Every change needed fast, automatic verification that the new renderer matched the vetted behavior of the old one, and assurances that it would scale. So we built the closed-loop software factory first.",
+        "note": "The key move was building the verification system before scaling agent output.",
+        "color": "amber"
+      },
+      {
+        "text": "By Black Friday, we had merged nearly 20,000 pull requests, averaging 1.4 million lines changed per week.",
+        "note": "Fast local specs and isolated tasks turned agent throughput into mergeable work.",
+        "color": "blue"
+      },
+      {
+        "text": "Human engineering attention gradually shifted toward improving those guardrails, owning tradeoffs on the riskiest changes, and deciding the architecture, infrastructure, and resiliency of the application.",
+        "note": "People moved up the stack from implementation to guardrails, architecture, and risk.",
+        "color": "green"
+      }
+    ],
+    "excerpt": "How do you rapidly rewrite a battle-tested system serving 5.5% of all websites (more than 14% of US ecommerce), and build enough confidence to replace it fully ahead of its highest traffic season?",
+    "block": {
+      "best_for": "Engineering teams planning agent-assisted rewrites of high-traffic legacy systems.",
+      "tip": "Build the verification loop before scaling agent throughput; make every task independently testable and reversible.",
+      "needs": [
+        "A behaviorally accurate baseline",
+        "Fast local end-to-end specs",
+        "Shadow traffic and staged routing"
+      ],
+      "start_here": [
+        "Define output parity against the current system, not an idealized spec.",
+        "Convert representative production behaviors into fast local specs with provenance.",
+        "Let agents claim isolated failing specs, then merge only when the full suite stays green."
+      ]
+    }
   }
 ]
