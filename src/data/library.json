@@ -7033,5 +7033,14 @@
         "Let agents claim isolated failing specs, then merge only when the full suite stays green."
       ]
     }
+  },
+  {
+    "slug": "midjourney-styles-prompts-6-400-curated-mj-style-references",
+    "title": "Midjourney Styles & Prompts — 6,400+ Curated MJ Style…",
+    "url": "https://mjpro.ai/mcp",
+    "domain": "mjpro.ai",
+    "saved_date": "2026-12-13",
+    "kind": "article",
+    "note": "MJ Pro is a free library of 6,400+ Midjourney images across 690+ styles, with prompts, style-reference codes and an MCP server for finding assets from Claude or ChatGPT."
   }
 ]
