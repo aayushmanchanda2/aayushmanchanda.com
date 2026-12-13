@@ -7041,6 +7041,35 @@
     "domain": "mjpro.ai",
     "saved_date": "2026-12-13",
     "kind": "article",
-    "note": "MJ Pro is a free library of 6,400+ Midjourney images across 690+ styles, with prompts, style-reference codes and an MCP server for finding assets from Claude or ChatGPT."
+    "note": "MJ Pro is a free library of 6,400+ Midjourney images across 690+ styles, with prompts, style-reference codes and an MCP server for finding assets from Claude or ChatGPT.",
+    "tldr": "MJ Pro is a free library of 6,400+ Midjourney style references, prompts and images, with an MCP server for searching from AI assistants.",
+    "highlights": [
+      {
+        "text": "This is mostly about styles. A lot of my prompts are simple because the style does the heavy lifting.",
+        "note": "The collection is organized around reusable visual styles rather than elaborate prompt recipes.",
+        "color": "amber"
+      },
+      {
+        "text": "The whole library is free: every style, prompt, style reference, and download. No subscription needed.",
+        "note": "The full archive can be browsed and copied without an account.",
+        "color": "green"
+      },
+      {
+        "text": "Use MJ Pro inside your AI assistant. Add the address below to Claude, ChatGPT or another app that can connect to an MCP server, then ask for images in plain words.",
+        "note": "The MCP server adds natural-language search inside compatible assistants.",
+        "color": "blue"
+      }
+    ],
+    "excerpt": "This collection is years of my creative exploration in one place. Every core style, every experiment, across every Midjourney version. Each version has its own unique aesthetic, and I wanted to preserve all of it rather than let it disappear with the next update. I am constantly adding new styles and collections as Midjourney evolves.",
+    "block": {
+      "best_for": "Finding Midjourney styles, prompts and image references by browsing or asking an AI assistant.",
+      "tip": "Start with a style you connect with, then adapt the prompt to your own subject.",
+      "needs": [],
+      "start_here": [
+        "Open any image to see its full prompt, style reference and parameters.",
+        "Copy the prompt or style reference, then use it with your own subject.",
+        "For assistant search, add https://mjpro.ai/mcp as a no-auth custom MCP server."
+      ]
+    }
   }
 ]
