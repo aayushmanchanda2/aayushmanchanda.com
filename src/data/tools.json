@@ -1804,5 +1804,14 @@
     "verdict": "watching",
     "note": "A public gallery of interactive tools made with Claude, organized into team, creative, and personal use.",
     "status_date": "2026-12-11"
+  },
+  {
+    "slug": "marked-dev-give-your-coding-agent-your-design-taste",
+    "name": "marked.dev",
+    "url": "https://marked.dev/explore",
+    "category": "unsorted",
+    "verdict": "watching",
+    "note": "A reference library that lets Claude Code, Codex and Cursor build from the interfaces and motion you save.",
+    "status_date": "2026-12-16"
   }
 ]
