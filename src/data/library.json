@@ -7071,5 +7071,14 @@
         "For assistant search, add https://mjpro.ai/mcp as a no-auth custom MCP server."
       ]
     }
+  },
+  {
+    "slug": "brand-world-models-the-next-generation-of-agentic-systems",
+    "title": "Brand World Models: The Next Generation of Agentic Systems",
+    "url": "https://brandworld.littleplains.com/",
+    "domain": "brandworld.littleplains.com",
+    "saved_date": "2026-12-16",
+    "kind": "article",
+    "note": "Little Plains maps the next layer after agentic brand kits: live context, dated decisions, and brand-specific evals that keep AI output aligned as a company changes."
   }
 ]
