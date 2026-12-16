@@ -7079,6 +7079,40 @@
     "domain": "brandworld.littleplains.com",
     "saved_date": "2026-12-16",
     "kind": "article",
-    "note": "Little Plains maps the next layer after agentic brand kits: live context, dated decisions, and brand-specific evals that keep AI output aligned as a company changes."
+    "note": "Little Plains maps the next layer after agentic brand kits: live context, dated decisions, and brand-specific evals that keep AI output aligned as a company changes.",
+    "tldr": "Little Plains proposes Brand World Models combining standards, live context, decision receipts and brand-specific evals to guide agentic creative work.",
+    "highlights": [
+      {
+        "text": "The kit holds the brand. The world around it holds the context.",
+        "note": "A static kit cannot carry the changing context around the brand.",
+        "color": "amber"
+      },
+      {
+        "text": "One model, four layers: standards, context, receipts and evals.",
+        "note": "The model separates enduring rules from live knowledge, decision history and checks.",
+        "color": "blue"
+      },
+      {
+        "text": "Scale won’t supply company knowledge, though.",
+        "note": "Stronger general models still lack the reasons behind company-specific decisions.",
+        "color": "green"
+      }
+    ],
+    "excerpt": "How to Make Your Brand Context-Aware & Multiplayer in 2027.",
+    "block": {
+      "best_for": "Teams building agentic brand systems that need current company context, traceable decisions and brand-specific quality checks.",
+      "tip": "Separate standards, context, receipts and evals so agents can see both the rule and why it exists.",
+      "needs": [
+        "Canonical brand standards",
+        "Current company context",
+        "Dated decision receipts",
+        "Brand-specific evals"
+      ],
+      "start_here": [
+        "Capture canonical brand standards and examples.",
+        "Record decisions with dates and reasons.",
+        "Test common outputs against brand-specific evals."
+      ]
+    }
   }
 ]
