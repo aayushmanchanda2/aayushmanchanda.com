@@ -1813,5 +1813,23 @@
     "verdict": "watching",
     "note": "A reference library that lets Claude Code, Codex and Cursor build from the interfaces and motion you save.",
     "status_date": "2026-12-16"
+  },
+  {
+    "slug": "cloudy-automated-ml-research-on-cloud-gpus",
+    "name": "Cloudy",
+    "url": "https://cloudy.so/home",
+    "category": "unsorted",
+    "verdict": "watching",
+    "note": "Cloudy runs parallel ML experiments on cloud GPUs, keeps the code and results, and returns a written report.",
+    "status_date": "2026-12-17"
+  },
+  {
+    "slug": "caramel-2-a-voice-model-that-runs-on-your-macbook",
+    "name": "cloudy.so",
+    "url": "https://cloudy.so/caramel",
+    "category": "unsorted",
+    "verdict": "watching",
+    "note": "A free 1.1B-parameter text-to-speech model with two expressive English voices that runs offline on Apple silicon.",
+    "status_date": "2026-12-17"
   }
 ]
