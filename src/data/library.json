@@ -7167,6 +7167,43 @@
     "domain": "claude.dev",
     "saved_date": "2026-12-18",
     "kind": "article",
-    "note": "Lydia Hallie updates Claude Code best practices for long-running sessions: trim stale instructions, enforce irreversible boundaries, sandbox commands, and make verification deterministic."
+    "note": "Lydia Hallie updates Claude Code best practices for long-running sessions: trim stale instructions, enforce irreversible boundaries, sandbox commands, and make verification deterministic.",
+    "tldr": "Claude Code guidance now centers on environment setup: simplify instructions, use auto mode carefully, enforce irreversible boundaries, sandbox execution, and automate verification.",
+    "highlights": [
+      {
+        "text": "Our best practices moved from the prompt to your setup.",
+        "note": "Long-running agents shift the burden to the environment.",
+        "color": "amber"
+      },
+      {
+        "text": "A never or always in your CLAUDE.md is still up to the model.",
+        "note": "Deterministic checks should enforce hard boundaries.",
+        "color": "blue"
+      },
+      {
+        "text": "If it writes the wrong code, you can still revert that, so you can leave that to the model.",
+        "note": "Reserve hard rules for irreversible outcomes.",
+        "color": "green"
+      },
+      {
+        "text": "The operating system enforces that for everything the command starts, including that dependency.",
+        "note": "Sandboxing limits the side effects of approved commands.",
+        "color": "pink"
+      }
+    ],
+    "excerpt": "Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.",
+    "block": {
+      "best_for": "Developers running long or unattended Claude Code sessions",
+      "tip": "Put irreversible boundaries in deny rules, hooks, CI checks, and sandbox controls instead of relying on prompts.",
+      "needs": [
+        "A Claude Code project",
+        "Access to Claude settings and project checks"
+      ],
+      "start_here": [
+        "Run /doctor prompt-audit.",
+        "Review old allow rules with /permissions.",
+        "Run /auto-mode-setup and read the draft before accepting it."
+      ]
+    }
   }
 ]
