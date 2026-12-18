@@ -7122,7 +7122,43 @@
     "domain": "a16zfrontier.com",
     "saved_date": "2026-12-18",
     "kind": "article",
-    "note": "Twenty-five a16z Frontier predictions for 2027, spanning agent labor markets, swarms, company structure, commerce, robotics, and machine-verifiable proof."
+    "note": "Twenty-five a16z Frontier predictions for 2027, spanning agent labor markets, swarms, company structure, commerce, robotics, and machine-verifiable proof.",
+    "tldr": "Twenty-five a16z Frontier forecasts cover agent markets, security, organizational design, commerce, robotics, formal proof, computing, and health in 2027.",
+    "highlights": [
+      {
+        "text": "The practical bottleneck to agent productivity on economically valuable tasks is collaboration.",
+        "note": "Specialization and coordination become the constraint.",
+        "color": "amber"
+      },
+      {
+        "text": "For most tasks today, a single agent is the better choice.",
+        "note": "Swarms belong on problems at the current frontier.",
+        "color": "blue"
+      },
+      {
+        "text": "It’s getting harder and harder to judge candidates based on a finished product; the decisions along the way become far more revealing.",
+        "note": "Revision history becomes a hiring signal.",
+        "color": "green"
+      },
+      {
+        "text": "Once we can rigorize anything that’s logical, we’ll be able to spot and resolve contradictions and other failure modes before they can cause problems.",
+        "note": "Formal verification expands beyond mathematics.",
+        "color": "pink"
+      }
+    ],
+    "excerpt": "Editor’s note: a16z released its annual “big ideas” from our partners across its apps, American Dynamism, bio, frontier, growth, infra, Speedrun, and other teams. Below are 25 points of view from across the a16z Frontier team on how agents will work with one another, what it means for firms and markets, how AI will prove and discover, and how we’ll make things and live better and longer.",
+    "block": {
+      "best_for": "Scanning 2027 forecasts across agents, markets, proof, computing, and health",
+      "tip": "Use the table of contents to jump to the forecast closest to your work.",
+      "needs": [
+        "Time to scan 25 short forecasts"
+      ],
+      "start_here": [
+        "Read the agent labor market forecast.",
+        "Compare the single-agent and swarm argument.",
+        "Review the claims about hiring signals and formal proof."
+      ]
+    }
   },
   {
     "slug": "rethinking-claude-code-best-practices",
