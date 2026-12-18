@@ -7114,5 +7114,23 @@
         "Test common outputs against brand-specific evals."
       ]
     }
+  },
+  {
+    "slug": "a-few-of-the-things-we-re-excited-about-at-the-frontier-2027",
+    "title": "A few of the things we’re excited about at the frontier…",
+    "url": "https://a16zfrontier.com/posts/article/big-ideas-2027/",
+    "domain": "a16zfrontier.com",
+    "saved_date": "2026-12-18",
+    "kind": "article",
+    "note": "Twenty-five a16z Frontier predictions for 2027, spanning agent labor markets, swarms, company structure, commerce, robotics, and machine-verifiable proof."
+  },
+  {
+    "slug": "rethinking-claude-code-best-practices",
+    "title": "Rethinking Claude Code best practices",
+    "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+    "domain": "claude.dev",
+    "saved_date": "2026-12-18",
+    "kind": "article",
+    "note": "Lydia Hallie updates Claude Code best practices for long-running sessions: trim stale instructions, enforce irreversible boundaries, sandbox commands, and make verification deterministic."
   }
 ]
